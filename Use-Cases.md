@@ -1,5 +1,5 @@
 # Iteration 1 use case
-img link
+https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/6ffff3a1c6ec9b381f0a82f66eda27cb2313d114/useCase_iteration1_strugglingDevelopers.jpeg
 
 ### Use Case Definition – Long Form
 ### Who is the primary actor, the secondary actor (s)?
