@@ -1,4 +1,5 @@
-# Iteration 1 use case
+# Iteration 1 
+## Use case
 ![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/6ffff3a1c6ec9b381f0a82f66eda27cb2313d114/useCase_iteration1_strugglingDevelopers.jpeg)
 
 ### Use Case Definition – Long Form
@@ -33,7 +34,13 @@ The actor desires to see which rooms can be booked, the details such as it’s c
 Not applicable for iteration 1.
 
 
-# Itaration 2 use case
+# Itaration 2 
+## Use case
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/Diagrams/Iteration%202/UseCase/useCase_iteration2_strugglingDevelopers.png)
+## Sequence diagram
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/Diagrams/Iteration%202/SequenceDiagram/sequenceDiagram_iteration2_strugglingDevelopers.jpeg)
+## Risk register
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/RiskRegister/riskRegister_iteration2_strugglingDevelopers.jpeg)
 
 ### Use Case Definition – Long Form
 ### Who is the primary actor, the secondary actor (s)?
