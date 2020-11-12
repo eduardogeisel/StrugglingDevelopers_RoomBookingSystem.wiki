@@ -37,10 +37,6 @@ Not applicable for iteration 1.
 # Itaration 2 
 ## Use case
 ![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/Diagrams/Iteration%202/UseCase/useCase_iteration2_strugglingDevelopers.png)
-## Sequence diagram
-![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/Diagrams/Iteration%202/SequenceDiagram/sequenceDiagram_iteration2_strugglingDevelopers.jpeg)
-## Risk register
-![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/RiskRegister/riskRegister_iteration2_strugglingDevelopers.jpeg)
 
 ### Use Case Definition – Long Form
 ### Who is the primary actor, the secondary actor (s)?
