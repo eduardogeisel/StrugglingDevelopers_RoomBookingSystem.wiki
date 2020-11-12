@@ -1,4 +1,4 @@
-On iteration 2, each member of the Struggling Developers group has been assigned a Feature. The Features and members assigned to them are as follows:
+On iteration 2, Soheila Hoseini, one of the members of the team  has left the project due to personal issues. Each of the remaining members of the Struggling Developers group has been assigned a Feature. The Features and members assigned to them are as follows:
 
 Booking Limitation (admin feature) - Eduardo Geisel Peres - 3 points
 
