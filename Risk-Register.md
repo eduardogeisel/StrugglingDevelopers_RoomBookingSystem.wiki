@@ -1,3 +1,3 @@
 # Iteration 2 Risk Register
 
-![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/1d7e2ae205c830375183159d525ec984bc01a7e4/RiskRegister/riskRegister_iteration2_strugglingDevelopers.jpeg)
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/05d0184e620735e1bacb47526a233321eb64ffa0/RiskRegister/riskRegister_iteration2_strugglingDevelopers.JPG)
