@@ -1,6 +1,6 @@
 On iteration 3, each member of the Struggling Developers group has been assigned a Feature. The Features and members assigned to them are as follows:
 
-Lock Rooms (admin feature) - Eduardo Geisel Peres - 3 points
+View Room Photos - Eduardo Geisel Peres - 3 points
 
 Notifications (Email...) - Mansi Joshi - 3 points
 
