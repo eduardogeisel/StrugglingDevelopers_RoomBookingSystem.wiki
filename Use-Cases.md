@@ -74,6 +74,7 @@ Not applicable for iteration 2.
 
 # Iteration 3 
 ## Use case
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/f04dd5263bc231f9088ec6080c8124c2013bae9d/Diagrams/Iteration%203/useCase_iteration3_strugglingDevelopers.PNG)
 
 ### Use Case Definition – Long Form
 ### Who is the primary actor, the secondary actor (s)?
