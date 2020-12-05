@@ -2,8 +2,8 @@ On iteration 3, each member of the Struggling Developers group has been assigned
 
 View Room Photos - Eduardo Geisel Peres - 3 points
 
-Notifications (Email...) - Mansi Joshi - 3 points
+Email notification - Mansi Joshi - 3 points
 
-Recurring Bookings - Chengze Wu (Travis) - 4 points
+User Feedback - Chengze Wu (Travis) - 4 points
 
 Each member is responsible for their own feature, should they need any assistance, they can help each other. The goal for Iteration #3 is to complete the final features and make the web app fully functional for the users and admins. Due date is November 27, 2020 at 11:00 am.
