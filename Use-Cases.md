@@ -74,7 +74,7 @@ Not applicable for iteration 2.
 
 # Iteration 3 
 ## Use case
-(https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/c1fd11decf1c6de2f41849be913f820a8bf5a15e/Diagrams/Iteration%203/useCase_iteration3_strugglingDevelopers.PNG)
+https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/c1fd11decf1c6de2f41849be913f820a8bf5a15e/Diagrams/Iteration%203/useCase_iteration3_strugglingDevelopers.PNG
 ### Use Case Definition – Long Form
 ### Who is the primary actor, the secondary actor (s)?
 The primary actor for iteration 3 is the User (Faculty/Student). The secondary actor is Admin.
