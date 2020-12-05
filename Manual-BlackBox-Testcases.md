@@ -1,0 +1,1 @@
+![](https://github.com/geiselperese/StrugglingDevelopers_RoomBookingSystem/blob/f4b23c32d3a997a1af3ec8a79471f2e9e2df2434/Diagrams/Iteration%203/Manual%20Blackbox%20Testcases.jpeg)
